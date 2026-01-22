@@ -1,0 +1,167 @@
+karts@DESKTOP-QDK5Q4T MINGW64 /c/Sporty-Project/exchange-rates-api-pytest (main)
+$ python -m pytest tests/test_exchange_rates.py --log-cli-level=INFO
+
+---------------------------- live log sessionstart ----------------------------
+INFO     pytest:conftest.py:10 ===== TEST SESSION STARTED =====
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\karts\AppData\Local\Python\pythoncore-3.14-64\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Sporty-Project\exchange-rates-api-pytest
+configfile: pytest.ini (WARNING: ignoring pytest config in pyproject.toml!)
+collecting ... collected 15 items
+
+tests/test_exchange_rates.py::test_verify_latest_rates_success[USD]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[USD]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:25 Testing latest exchange rates for base currency: USD
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/USD
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:35 Response successfully validated against LatestRatesSuccess schema
+INFO     tests.test_exchange_rates:test_exchange_rates.py:51 Test passed for base currency: USD
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[USD]
+PASSED                                                                   [  6%]
+tests/test_exchange_rates.py::test_verify_latest_rates_success[EUR]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[EUR]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:25 Testing latest exchange rates for base currency: EUR
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/EUR
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:35 Response successfully validated against LatestRatesSuccess schema
+INFO     tests.test_exchange_rates:test_exchange_rates.py:51 Test passed for base currency: EUR
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[EUR]
+PASSED                                                                   [ 13%]
+tests/test_exchange_rates.py::test_verify_latest_rates_success[GBP]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[GBP]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:25 Testing latest exchange rates for base currency: GBP
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/GBP
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:35 Response successfully validated against LatestRatesSuccess schema
+INFO     tests.test_exchange_rates:test_exchange_rates.py:51 Test passed for base currency: GBP
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_verify_latest_rates_success[GBP]
+PASSED                                                                   [ 20%]
+tests/test_exchange_rates.py::test_pair_conversion_success[USD-EUR-1]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_success[USD-EUR-1]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:64 Testing pair conversion: USD \u2192 EUR (amount=1)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/USD/EUR/1
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:78 Pair conversion response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:92 Pair conversion test passed: USD \u2192 EUR\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_success[USD-EUR-1]
+PASSED                                                                   [ 26%]
+tests/test_exchange_rates.py::test_pair_conversion_success[EUR-GBP-10]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_success[EUR-GBP-10]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:64 Testing pair conversion: EUR \u2192 GBP (amount=10)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/EUR/GBP/10
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:78 Pair conversion response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:92 Pair conversion test passed: EUR \u2192 GBP\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_success[EUR-GBP-10]
+PASSED                                                                   [ 33%]
+tests/test_exchange_rates.py::test_pair_conversion_success[GBP-USD-100]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_success[GBP-USD-100]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:64 Testing pair conversion: GBP \u2192 USD (amount=100)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/GBP/USD/100
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:78 Pair conversion response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:92 Pair conversion test passed: GBP \u2192 USD\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_success[GBP-USD-100]
+PASSED                                                                   [ 40%]
+tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[USD-GBP-100]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[USD-GBP-100]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:105 Fetching latest rates for: USD
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/USD
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:111 Rate from get_latest_rates: 1 USD = 0.7447 GBP
+INFO     tests.test_exchange_rates:test_exchange_rates.py:114 Calling pair conversion endpoint: USD \u2192 GBP (amount=100)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/USD/GBP/100
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:123 Expected result (0.7447  100) = 74.47
+INFO     tests.test_exchange_rates:test_exchange_rates.py:124 Actual result from /pair: 74.47
+INFO     tests.test_exchange_rates:test_exchange_rates.py:131 Cross-endpoint consistency test passed: USD \u2192 GBP (amount=100)\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[USD-GBP-100]
+PASSED                                                                   [ 46%]
+tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[EUR-USD-50]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[EUR-USD-50]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:105 Fetching latest rates for: EUR
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/EUR
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:111 Rate from get_latest_rates: 1 EUR = 1.1701 USD
+INFO     tests.test_exchange_rates:test_exchange_rates.py:114 Calling pair conversion endpoint: EUR \u2192 USD (amount=50)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/EUR/USD/50
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:123 Expected result (1.1701  50) = 58.504999999999995
+INFO     tests.test_exchange_rates:test_exchange_rates.py:124 Actual result from /pair: 58.505
+INFO     tests.test_exchange_rates:test_exchange_rates.py:131 Cross-endpoint consistency test passed: EUR \u2192 USD (amount=50)\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[EUR-USD-50]
+PASSED                                                                   [ 53%]
+tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[GBP-EUR-25]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[GBP-EUR-25]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:105 Fetching latest rates for: GBP
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/latest/GBP
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:111 Rate from get_latest_rates: 1 GBP = 1.1476 EUR
+INFO     tests.test_exchange_rates:test_exchange_rates.py:114 Calling pair conversion endpoint: GBP \u2192 EUR (amount=25)\nINFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/pair/GBP/EUR/25
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:123 Expected result (1.1476  25) = 28.689999999999998
+INFO     tests.test_exchange_rates:test_exchange_rates.py:124 Actual result from /pair: 28.69
+INFO     tests.test_exchange_rates:test_exchange_rates.py:131 Cross-endpoint consistency test passed: GBP \u2192 EUR (amount=25)\nINFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_pair_conversion_result_matches_latest_rates[GBP-EUR-25]
+PASSED                                                                   [ 60%]
+tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[USD-2020-1-1]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[USD-2020-1-1]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:144 Testing historical rates access restriction for USD on 2020-01-01
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/history/USD/2020/1/1
+INFO     src.http.session:session.py:13 Status code: 403
+INFO     tests.test_exchange_rates:test_exchange_rates.py:154 Error response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:159 Historical endpoint correctly rejected request due to plan limitations (error_type=plan-upgrade-required)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[USD-2020-1-1]
+PASSED                                                                   [ 66%]
+tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[EUR-2021-6-15]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[EUR-2021-6-15]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:144 Testing historical rates access restriction for EUR on 2021-06-15
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/history/EUR/2021/6/15
+INFO     src.http.session:session.py:13 Status code: 403
+INFO     tests.test_exchange_rates:test_exchange_rates.py:154 Error response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:159 Historical endpoint correctly rejected request due to plan limitations (error_type=plan-upgrade-required)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[EUR-2021-6-15]
+PASSED                                                                   [ 73%]
+tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[GBP-2022-12-31]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[GBP-2022-12-31]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:144 Testing historical rates access restriction for GBP on 2022-12-31
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/history/GBP/2022/12/31
+INFO     src.http.session:session.py:13 Status code: 403
+INFO     tests.test_exchange_rates:test_exchange_rates.py:154 Error response validated successfully
+INFO     tests.test_exchange_rates:test_exchange_rates.py:159 Historical endpoint correctly rejected request due to plan limitations (error_type=plan-upgrade-required)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_historical_rates_not_available_on_plan[GBP-2022-12-31]
+PASSED                                                                   [ 80%]
+tests/test_exchange_rates.py::test_supported_codes_success[USD]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_supported_codes_success[USD]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:172 Testing supported currency codes endpoint (expecting USD)
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/codes
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:198 Supported codes test passed (verified presence of USD)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_supported_codes_success[USD]
+PASSED                                                                   [ 86%]
+tests/test_exchange_rates.py::test_supported_codes_success[EUR]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_supported_codes_success[EUR]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:172 Testing supported currency codes endpoint (expecting EUR)
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/codes
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:198 Supported codes test passed (verified presence of EUR)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_supported_codes_success[EUR]
+PASSED                                                                   [ 93%]
+tests/test_exchange_rates.py::test_supported_codes_success[GBP]
+-------------------------------- live log call --------------------------------
+INFO     pytest:conftest.py:23 START TEST: tests/test_exchange_rates.py::test_supported_codes_success[GBP]
+INFO     tests.test_exchange_rates:test_exchange_rates.py:172 Testing supported currency codes endpoint (expecting GBP)
+INFO     src.http.session:session.py:9 HTTP GET https://v6.exchangerate-api.com/v6/32dcba6cf5c6110e98de463c/codes
+INFO     src.http.session:session.py:13 Status code: 200
+INFO     tests.test_exchange_rates:test_exchange_rates.py:198 Supported codes test passed (verified presence of GBP)
+INFO     pytest:conftest.py:25 END TEST: tests/test_exchange_rates.py::test_supported_codes_success[GBP]
+PASSED                                                                   [100%]--------------------------- live log sessionfinish ----------------------------
+INFO     pytest:conftest.py:14 ===== TEST SESSION FINISHED (exit code: 0) =====
+2026-01-22 09:30:28,215 | INFO | pytest | ===== TEST SESSION FINISHED (exit code: 0) =====
+
+
+============================= 15 passed in 6.28s ==============================

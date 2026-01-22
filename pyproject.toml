@@ -1,0 +1,11 @@
+[project]
+name = "exchange-rate-api-tests"
+version = "0.1.0"
+dependencies = [
+    "requests",
+    "pydantic>=2.0",
+    "pytest"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
